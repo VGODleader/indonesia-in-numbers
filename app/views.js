@@ -52,7 +52,7 @@ export function overviewView() {
     <p><strong>Steady five-percent growth.</strong> Outside the pandemic year, GDP has grown between 4.9% and 5.3% every year since 2015,
     powered less by commodities than by 283 million domestic consumers.</p>
     <p><strong>Poverty at a record low.</strong> The poverty rate fell to 8.57% in September 2024, the lowest BPS has recorded —
-    while the richest province, Jakarta, holds 15,899 people per km² and Highland Papua just 27. The averages hide a vast spread,
+    while the richest province, Jakarta, holds 15,907 people per km² and Highland Papua just 27. The averages hide a vast spread,
     which is why this site always shows the provinces, not only the nation.</p></section>`;
   return hero + kpiCards(headline) + gdp + pop + glance + insight;
 }
@@ -121,7 +121,7 @@ export function provincesView() {
     "Population is the BPS Census 2020 count; area is land area in km²; density is computed from the two. Java's six provinces hold 56% of the nation on 7% of its land. The four Papuan provinces created in 2022 are shown with their census counts inside the former Papua province.",
     controls + table);
   const top = panel("Largest and smallest",
-    "West Java alone (48.27 million) outnumbers the ten smallest provinces combined. Jakarta is the densest at 15,899 people per km²; Highland Papua the sparsest at 27.",
+    "West Java alone (48.27 million) outnumbers the ten smallest provinces combined. Jakarta is the densest at 15,907 people per km²; Highland Papua the sparsest at 27.",
     shareBars([...provinces].sort((a, b) => b.population - a.population).slice(0, 8).map((p) => ({ name: p.name, share: Math.round(p.population / total * 1000) / 10 })), { color: "#b45309", format: (v) => `${v}% of nation` }));
   return `<header class="page-head"><h1>Provinces</h1><p>Thirty-eight provinces across five main island groups — search, sort and filter the full table.</p></header>` + body + top;
 }

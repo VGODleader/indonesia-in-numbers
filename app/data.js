@@ -30,7 +30,7 @@ export const country = {
 // the change a reader most wants next to it.
 export const headline = [
   { label: "Population", value: "283.5 million", delta: "+0.8% in 2024", source: "World Bank, 2024" },
-  { label: "GDP (current US$)", value: "$1.40 trillion", delta: "6th largest in Asia", source: "World Bank, 2024" },
+  { label: "GDP (current US$)", value: "$1.40 trillion", delta: "Largest economy in Southeast Asia", source: "World Bank, 2024" },
   { label: "Real GDP growth", value: "5.03%", delta: "Full year 2024", source: "BPS, Feb 2025" },
   { label: "GDP per capita", value: "$4,925", delta: "Upper-middle income", source: "World Bank, 2024" },
   { label: "Human Development Index", value: "0.728", delta: "High human development", source: "UNDP, 2023" },
