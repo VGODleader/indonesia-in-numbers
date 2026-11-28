@@ -1,0 +1,153 @@
+/* Nusantara in Numbers — a deep-green and warm-amber identity on paper
+   white, set in system serif for display and system sans for data. */
+
+:root {
+  --green: #0b6e4f;
+  --green-dark: #084c37;
+  --amber: #b45309;
+  --ink: #1c2420;
+  --muted: #5b6660;
+  --paper: #fdfcf9;
+  --card: #ffffff;
+  --line: #e3e0d5;
+  --soft: #f2f0e6;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.55;
+}
+
+.site-head {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1.5rem;
+  padding: 0.7rem clamp(1rem, 4vw, 2.5rem);
+  background: var(--green-dark);
+  color: #fff;
+}
+
+.brand { display: flex; align-items: center; gap: 0.65rem; color: #fff; text-decoration: none; margin-right: auto; }
+.brand-mark {
+  display: grid; place-items: center; width: 2.3rem; height: 2.3rem;
+  background: var(--amber); color: #fff; border-radius: 0.5rem;
+  font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 1.35rem;
+}
+.brand-text { font-weight: 700; font-size: 1.12rem; line-height: 1.15; }
+.brand-text em { font-family: Georgia, serif; font-weight: 400; }
+.brand-text small { display: block; font-weight: 400; font-size: 0.72rem; color: #bfe3d4; letter-spacing: 0.04em; text-transform: uppercase; }
+
+.nav { display: flex; flex-wrap: wrap; gap: 0.25rem; }
+.nav a {
+  color: #d9efe5; text-decoration: none; padding: 0.42rem 0.8rem; border-radius: 2rem; font-size: 0.95rem;
+}
+.nav a:hover { background: rgba(255, 255, 255, 0.14); color: #fff; }
+.nav a.active { background: #fff; color: var(--green-dark); font-weight: 600; }
+
+main { max-width: 1080px; margin: 0 auto; padding: 1.5rem clamp(1rem, 4vw, 2rem) 3rem; }
+
+.hero { padding: 2.2rem 0 0.5rem; }
+.hero-kicker { color: var(--amber); font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; font-size: 0.8rem; margin: 0 0 0.6rem; }
+.hero h1 {
+  font-family: Georgia, "Times New Roman", serif; font-weight: 700;
+  font-size: clamp(2rem, 5.2vw, 3.4rem); line-height: 1.08; margin: 0 0 1rem; color: var(--green-dark);
+}
+.hero-lede { font-size: 1.12rem; max-width: 44rem; color: #333d37; margin: 0 0 1.4rem; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 0.7rem; margin: 0; }
+.btn {
+  background: var(--green); color: #fff; text-decoration: none; font-weight: 600;
+  padding: 0.65rem 1.2rem; border-radius: 0.55rem;
+}
+.btn:hover { background: var(--green-dark); }
+.btn-ghost { background: transparent; color: var(--green-dark); border: 2px solid var(--green); }
+.btn-ghost:hover { background: var(--soft); }
+
+.page-head { padding: 1.2rem 0 0.4rem; }
+.page-head h1 { font-family: Georgia, serif; font-size: clamp(1.8rem, 4vw, 2.6rem); color: var(--green-dark); margin: 0 0 0.4rem; }
+.page-head p { font-size: 1.08rem; color: #333d37; max-width: 46rem; margin: 0; }
+
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(225px, 1fr)); gap: 0.9rem; margin: 1.6rem 0 0.4rem; }
+.kpi { background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--green); border-radius: 0.7rem; padding: 1rem 1.1rem; }
+.kpi-label { margin: 0; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.kpi-value { margin: 0.25rem 0 0.1rem; font-size: 1.65rem; font-weight: 700; color: var(--green-dark); }
+.kpi-delta { margin: 0; color: var(--amber); font-weight: 600; font-size: 0.92rem; }
+.kpi-source, .fact-source { margin: 0.3rem 0 0; font-size: 0.78rem; color: var(--muted); }
+
+.panel { background: var(--card); border: 1px solid var(--line); border-radius: 0.8rem; padding: 1.3rem 1.4rem; margin: 1.4rem 0; }
+.panel h2 { font-family: Georgia, serif; color: var(--green-dark); font-size: 1.35rem; margin: 0 0 0.35rem; }
+.panel-note { color: var(--muted); font-size: 0.93rem; margin: 0 0 0.9rem; max-width: 52rem; }
+
+.chart { width: 100%; height: auto; display: block; }
+.grid { stroke: var(--line); stroke-width: 1; }
+.axis { font-size: 12px; fill: var(--muted); }
+.bar-value { font-size: 12px; font-weight: 600; fill: var(--ink); }
+.chart-end { font-size: 14px; font-weight: 700; fill: var(--green-dark); }
+.pyr-male { fill: #2563eb; }
+.pyr-female { fill: #db2777; }
+.pyr-band { font-size: 12px; font-weight: 600; fill: var(--ink); }
+.pyr-value { font-size: 12px; fill: var(--muted); }
+
+.share-bars { display: grid; gap: 0.45rem; }
+.share-row { display: grid; grid-template-columns: minmax(9rem, 15rem) 1fr 6.5rem; align-items: center; gap: 0.8rem; }
+.share-name { font-size: 0.95rem; }
+.share-track { background: var(--soft); border-radius: 1rem; height: 0.85rem; overflow: hidden; }
+.share-fill { display: block; height: 100%; border-radius: 1rem; }
+.share-value { font-weight: 600; font-size: 0.92rem; }
+
+.donut-wrap { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center; }
+.donut { width: 240px; height: 240px; flex: none; }
+.donut-legend { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.4rem; font-size: 0.97rem; }
+.donut-legend .dot { display: inline-block; width: 0.8rem; height: 0.8rem; border-radius: 0.25rem; margin-right: 0.55rem; }
+
+.fact-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(215px, 1fr)); gap: 0.9rem; margin: 0; }
+.fact { background: var(--soft); border-radius: 0.6rem; padding: 0.85rem 1rem; }
+.fact dt { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); }
+.fact dd { margin: 0.2rem 0 0; font-size: 1.12rem; font-weight: 700; color: var(--green-dark); }
+
+.glance { width: 100%; border-collapse: collapse; font-size: 0.97rem; }
+.glance th { text-align: left; color: var(--muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.55rem 0.8rem 0.55rem 0; vertical-align: top; width: 11rem; }
+.glance td { padding: 0.55rem 1.4rem 0.55rem 0; vertical-align: top; }
+.glance tr { border-bottom: 1px solid var(--line); }
+.glance tr:last-child { border-bottom: none; }
+
+.insight { border-left: 5px solid var(--amber); background: #fbf6ec; border-radius: 0 0.8rem 0.8rem 0; padding: 1.2rem 1.4rem; margin: 1.4rem 0; }
+.insight h2 { font-family: Georgia, serif; color: var(--green-dark); margin: 0 0 0.5rem; font-size: 1.3rem; }
+.insight p { margin: 0.5rem 0; max-width: 52rem; }
+
+.controls { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 1rem; }
+.controls label { display: grid; gap: 0.3rem; font-size: 0.85rem; font-weight: 600; color: var(--muted); }
+.controls input, .controls select {
+  font: inherit; color: var(--ink); padding: 0.5rem 0.7rem; border: 1px solid var(--line);
+  border-radius: 0.5rem; background: #fff; min-width: 13rem;
+}
+.controls input:focus, .controls select:focus { outline: 2px solid var(--green); outline-offset: 1px; }
+
+.table-wrap { overflow-x: auto; }
+.prov-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; min-width: 560px; }
+.prov-table th { text-align: left; background: var(--green-dark); color: #fff; padding: 0.6rem 0.8rem; }
+.prov-table td { padding: 0.5rem 0.8rem; border-bottom: 1px solid var(--line); }
+.prov-table tr:nth-child(even) td { background: var(--soft); }
+.prov-table .num, .prov-table th.num { text-align: right; font-variant-numeric: tabular-nums; }
+.prov-name { font-weight: 600; }
+.empty { text-align: center; color: var(--muted); padding: 1.5rem !important; }
+
+.source { padding: 0.9rem 0; border-bottom: 1px solid var(--line); }
+.source:last-child { border-bottom: none; }
+.source h3 { margin: 0 0 0.25rem; color: var(--green-dark); font-size: 1.05rem; }
+.source p { margin: 0.15rem 0; }
+
+.site-foot { border-top: 1px solid var(--line); background: var(--soft); color: var(--muted); font-size: 0.88rem; }
+.site-foot p { max-width: 1080px; margin: 0 auto; padding: 0.7rem clamp(1rem, 4vw, 2rem); }
+.site-foot a { color: var(--green-dark); }
+
+@media (max-width: 640px) {
+  .share-row { grid-template-columns: 7.5rem 1fr 5.2rem; gap: 0.5rem; }
+  .glance th { width: 7.5rem; }
+  .donut { width: 190px; height: 190px; }
+  .panel { padding: 1.1rem 1rem; }
+  .brand-text small { display: none; }
+}
